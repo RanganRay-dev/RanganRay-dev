@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Rangan Ray
 
-<!--
-**RanganRay-dev/RanganRay-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer in Bangalore, building backend systems in Go.
 
-Here are some ideas to get you started:
+## What I do
+I'm a Software Development Engineer, Usually I work on:
+- Concurrent microservices in Go for financial reconciliation
+- gRPC and REST APIs and data ingestion pipelines
+- Rule and exception engines, audit logging and access control
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **Supply Chain Efficiency**: demand forecasting with TensorFlow and Scikit-learn, combined with Ethereum and Hyperledger Fabric for transaction transparency
+
+## Tech I work with
+**Languages:** Go, Python, Java, Kotlin, C/C++, JavaScript, SQL
+**Backend and data:** FastAPI, Node, PostgreSQL, MySQL, Redis
+**ML:** PyTorch, TensorFlow, Scikit-learn, Hugging Face, OpenCV
+**Cloud and DevOps:** Docker, Kubernetes, GitHub Actions, Jenkins, AWS, Azure, Google Cloud
+**Apps and web:** Flutter, React
+
+## Education
+B.Tech in Information Technology, Vellore Institute of Technology (2021–2025)
+
+## Contact
+[ranganray99@gmail.com](mailto:ranganray99@gmail.com)
